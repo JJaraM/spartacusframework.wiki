@@ -6,4 +6,3 @@ The following project structure has multiple subprojects, so in that way I can b
 
 # Jar Creation
 This framework is going to create only light jars and inside of this we are going to define the dependencies that we want to have for our application. 
-
