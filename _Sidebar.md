@@ -2,3 +2,4 @@
 
 # **Set Guide**
 * [Gradle Setup](https://github.com/JJaraM/spartacusframework/wiki/Grade-Setup)
+** [Bom] (https://github.com/JJaraM/spartacusframework/wiki/Bom)
