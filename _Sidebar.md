@@ -3,3 +3,7 @@
 # **Setup Guide**
 * [Gradle Setup](https://github.com/JJaraM/spartacusframework/wiki/Grade-Setup)  
   * [Bom](https://github.com/JJaraM/spartacusframework/wiki/Bom)
+
+# **Spring Support**
+* [Spring Cloud](https://github.com/JJaraM/spartacusframework/wiki/Spring-Cloud)
+  * [Configuration Server](https://github.com/JJaraM/spartacusframework/wiki/Configuration-Server)
