@@ -3,7 +3,7 @@ The auto-configuration module that I used for this is `spartacusframework-config
 
 This module is going to use the `spring.factories` that is located under `src/main/resources/META-INF`
 
-
+Example of how works:
 ```java
 @Primary
 @ConditionalOnMissingBean
@@ -16,3 +16,5 @@ This module is going to use the `spring.factories` that is located under `src/ma
    return configClientProperties
 }
 ```
+
+If there is not value define by the application we are going to run some default values, so in this way everything work smoothly
